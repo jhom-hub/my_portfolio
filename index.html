@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jhomell Jaspio — Full-Stack Web Developer</title>
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <!-- main css -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <header class="navbar-wrapper">
+        <nav class="navbar">
+            <!-- Logo / Brand -->
+            <a href="#" class="nav-logo">
+                Jhomell<span class="accent-dot">.</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="nav-cta">Let's Talk</a></li>
+            </ul>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- landing page / hero section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <!-- Left Column: Copy & Actions -->
+                <div class="col-lg-6">
+                    <div class="status-badge mb-3">
+                        <span class="pulse-dot"></span>
+                        Available for new opportunities
+                    </div>
+
+                    <h1 class="hero-title">
+                        I build fast, accessible web apps that turn ideas into reality.
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Full-stack web developer building reliable, database-driven web applications with PHP,
+                        CodeIgniter, JavaScript, and Bootstrap.
+                    </p>
+
+                    <div class="action-buttons">
+                        <a href="#projects" class="btn-view-work">View My Work</a>
+                        <a href="https://drive.google.com/file/d/1XzP1XAOnFJxRE5w6WmEkmj7HBSJx8NOu/view?usp=sharing"
+                            target="_blank" rel="noopener noreferrer" class="btn-download-resume">View Resume</a>
+                    </div>
+
+                    <!-- Tech Stack Strip -->
+                    <div class="tech-stack-bar">
+                        <span class="tech-label">Tech Stack</span>
+                        <div class="tech-icons">
+                            <span class="tech-pill">CodeIgniter 3 &amp; 4</span>
+                            <span class="tech-pill">PHP</span>
+                            <span class="tech-pill">JS</span>
+                            <span class="tech-pill">HTML5</span>
+                            <span class="tech-pill">CSS3</span>
+                            <span class="tech-pill">jQuery</span>
+                            <span class="tech-pill">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Framed Portrait -->
+                <div class="col-lg-6">
+                    <div class="hero-image-card">
+                        <div class="floating-badge badge-location">
+                            <span class="accent-dot">●</span> Based in Philippines
+                        </div>
+                        <div class="floating-badge badge-status">
+                            <span class="online-dot">●</span> Online
+                        </div>
+                        <img src="assets/images/me.jpeg" alt="Portrait of Jhomell Jaspio" class="hero-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- about section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Turning complex problems into simple, clean interfaces.</h2>
+            </div>
+
+            <div class="row align-items-start g-5">
+                <!-- Left Column: Short Bio & Currently Learning -->
+                <div class="col-lg-7">
+                    <div class="about-bio">
+                        <p>
+                            I'm a full-stack web developer based in the Philippines who enjoys building fast, reliable
+                            web applications from front to back. I specialize in turning business requirements into
+                            clean, functional systems using PHP, CodeIgniter 3 &amp; 4, and MySQL.
+                        </p>
+                        <p>
+                            On the front end, I craft responsive, user-friendly interfaces with HTML, CSS, Bootstrap,
+                            JavaScript, and jQuery—focusing on clean, maintainable code that runs smoothly across all
+                            devices.
+                        </p>
+                        <p>
+                            Outside of coding, you'll usually find me exploring the outdoors, taking photos, or diving
+                            into a good coffee shop with my laptop.
+                        </p>
+                    </div>
+
+                    <!-- Currently Exploring Pill -->
+                    <div class="currently-learning">
+                        <span class="learning-dot"></span>
+                        <span><strong>Currently exploring:</strong> Next.js, Node.js, and Web Accessibility
+                            (WCAG)</span>
+                    </div>
+                </div>
+
+                <!-- Right Column: Quick Highlights / Stats -->
+                <div class="col-lg-5">
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="stat-card">
+                                <h3 class="stat-number">10+</h3>
+                                <p class="stat-label">Projects Built</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-card">
+                                <h3 class="stat-number">2+</h3>
+                                <p class="stat-label">Years Coding</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-card">
+                                <h3 class="stat-number">PH</h3>
+                                <p class="stat-label">Remote Friendly</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-card">
+                                <h3 class="stat-number">FS</h3>
+                                <p class="stat-label">End-to-End Apps</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Compact Timeline (Experience & Education) -->
+            <div class="about-timeline mt-5">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="timeline-card">
+                            <span class="timeline-date">2025 – Present</span>
+                            <h4 class="timeline-role">Full-Stack Developer</h4>
+                            <p class="timeline-desc">Building custom web applications, admin dashboards, and
+                                database-driven systems using CodeIgniter, PHP, MySQL, and Bootstrap.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="timeline-card">
+                            <span class="timeline-date">2022 – 2026</span>
+                            <h4 class="timeline-role">B.S. in Information Technology</h4>
+                            <p class="timeline-desc">Replace this with your school name, capstone project, or key
+                                academic focus.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- skills section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <span class="section-tag">My Skills</span>
+                <h2 class="section-title">Tools &amp; technologies I use to build web applications.</h2>
+            </div>
+
+            <div class="row g-4">
+                <!-- Front-End -->
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <div class="skill-icon-box">
+                            <i data-feather="layout"></i>
+                        </div>
+                        <h3 class="skill-category">Front-End</h3>
+                        <p class="skill-desc">Building responsive, clean, and interactive user interfaces that work
+                            across all screen sizes.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">Bootstrap</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">jQuery</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Back-End -->
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <div class="skill-icon-box">
+                            <i data-feather="server"></i>
+                        </div>
+                        <h3 class="skill-category">Back-End</h3>
+                        <p class="skill-desc">Developing structured MVC logic, authentication systems, and server-side
+                            workflows.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">CodeIgniter 3</span>
+                            <span class="skill-tag">CodeIgniter 4</span>
+                            <span class="skill-tag">MVC Architecture</span>
+                            <span class="skill-tag">REST / AJAX</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database & Workflow -->
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <div class="skill-icon-box">
+                            <i data-feather="database"></i>
+                        </div>
+                        <h3 class="skill-category">Database &amp; Tools</h3>
+                        <p class="skill-desc">Designing relational schemas, writing optimized queries, and managing
+                            day-to-day workflows.</p>
+                        <div class="skill-tags">
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">CRUD Systems</span>
+                            <span class="skill-tag">Responsive Design</span>
+                            <span class="skill-tag">Git</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- projects section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <span class="section-tag">My Projects</span>
+                <h2 class="section-title">Selected in-house systems &amp; web applications I've built.</h2>
+            </div>
+
+            <div class="row g-4">
+                <!-- Project 1: Shuttle Allocation -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <span class="project-type-badge">In-House System</span>
+                            <img src="assets/images/exImg.jpg" alt="Shuttle Allocation System" class="project-img">
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Shuttle Allocation</h3>
+                            <p class="project-desc">
+                                Designed a real-time monitoring dashboard to validate allocations and track headcount
+                                across transport routes.
+                            </p>
+                            <div class="project-tech">
+                                <span class="project-tag">CodeIgniter</span>
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">SQL</span>
+                                <span class="project-tag">JS / jQuery</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="project-status">
+                                    <i data-feather="lock"></i> Private / Internal
+                                </span>
+                                <a href="#contact" class="project-link-primary">
+                                    <i data-feather="eye"></i> Request Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Green Products -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <span class="project-type-badge">Supplier Portal</span>
+                            <img src="assets/images/exImg.jpg" alt="Green Products Supplier Portal" class="project-img">
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Green Products</h3>
+                            <p class="project-desc">
+                                Developed a supplier portal for environmental compliance uploads, approval workflows,
+                                and automated dashboard reporting.
+                            </p>
+                            <div class="project-tech">
+                                <span class="project-tag">CodeIgniter</span>
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">SQL</span>
+                                <span class="project-tag">Bootstrap</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="project-status">
+                                    <i data-feather="lock"></i> Private / Internal
+                                </span>
+                                <a href="#contact" class="project-link-primary">
+                                    <i data-feather="eye"></i> Request Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Centralized Permit and Licenses Monitoring System -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <span class="project-type-badge">In-House System</span>
+                            <img src="assets/images/exImg.jpg" alt="Centralized Permit and Licenses Monitoring System"
+                                class="project-img">
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Centralized Permit &amp; Licenses Monitoring</h3>
+                            <p class="project-desc">
+                                Built a tracking system with automated email notification triggers for upcoming and
+                                expired permits.
+                            </p>
+                            <div class="project-tech">
+                                <span class="project-tag">CodeIgniter</span>
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">SQL</span>
+                                <span class="project-tag">Bootstrap</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="project-status">
+                                    <i data-feather="lock"></i> Private / Internal
+                                </span>
+                                <a href="#contact" class="project-link-primary">
+                                    <i data-feather="eye"></i> Request Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Environmental Checksheet System -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <span class="project-type-badge">In-House System</span>
+                            <img src="assets/images/exImg.jpg" alt="Environmental Checksheet System"
+                                class="project-img">
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Environmental Checksheet System</h3>
+                            <p class="project-desc">
+                                Engineered an interactive inspection system featuring visual red-flag indicators and
+                                area-specific defect logging on the main dashboard.
+                            </p>
+                            <div class="project-tech">
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">jQuery</span>
+                                <span class="project-tag">SQL</span>
+                                <span class="project-tag">Bootstrap</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="project-status">
+                                    <i data-feather="lock"></i> Private / Internal
+                                </span>
+                                <a href="#contact" class="project-link-primary">
+                                    <i data-feather="eye"></i> Request Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: MIS Online Reservation System -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <span class="project-type-badge">In-House System</span>
+                            <img src="assets/images/exImg.jpg" alt="MIS Online Reservation System" class="project-img">
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">MIS Online Reservation System</h3>
+                            <p class="project-desc">
+                                Created an appointment booking system capping daily slots to optimize departmental
+                                support request handling.
+                            </p>
+                            <div class="project-tech">
+                                <span class="project-tag">CodeIgniter</span>
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">jQuery</span>
+                                <span class="project-tag">SQL</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="project-status">
+                                    <i data-feather="lock"></i> Private / Internal
+                                </span>
+                                <a href="#contact" class="project-link-primary">
+                                    <i data-feather="eye"></i> Request Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: HR Workhours Report System (Intern) -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <span class="project-type-badge intern-badge">Internship</span>
+                            <img src="assets/images/exImg.jpg" alt="HR Workhours Report System" class="project-img">
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">HR Workhours Report System</h3>
+                            <p class="project-desc">
+                                Developed a web utility to compute and aggregate employee work hours for HR processing.
+                            </p>
+                            <div class="project-tech">
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">SQL</span>
+                                <span class="project-tag">HTML / CSS</span>
+                                <span class="project-tag">Bootstrap</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="project-status">
+                                    <i data-feather="lock"></i> Private / Internal
+                                </span>
+                                <a href="#contact" class="project-link-primary">
+                                    <i data-feather="eye"></i> Request Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7: Job Description Archiving System (Intern) -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <div class="project-img-wrapper">
+                            <span class="project-type-badge intern-badge">Internship</span>
+                            <img src="assets/images/exImg.jpg" alt="Job Description Archiving System"
+                                class="project-img">
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Job Description Archiving System</h3>
+                            <p class="project-desc">
+                                Built an internal digital archiving application for corporate job description documents.
+                            </p>
+                            <div class="project-tech">
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">SQL</span>
+                                <span class="project-tag">jQuery</span>
+                                <span class="project-tag">Bootstrap</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="project-status">
+                                    <i data-feather="lock"></i> Private / Internal
+                                </span>
+                                <a href="#contact" class="project-link-primary">
+                                    <i data-feather="eye"></i> Request Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-cta-card">
+                <span class="section-tag">Let's Talk</span>
+                <h2 class="section-title">Interested in working together or seeing a system demo?</h2>
+                <p class="contact-subtitle">
+                    Since my previous projects are internal company systems, I'd be happy to walk you through them,
+                    discuss my architecture approach, or talk about new full-stack opportunities.
+                </p>
+
+                <div class="contact-actions">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jpjaspio1@gmail.com&su=Portfolio%20Inquiry%20%2F%20System%20Walkthrough"
+                        target="_blank" rel="noopener noreferrer" class="btn-email-direct">
+                        <i data-feather="mail"></i> Email Me Directly
+                    </a>
+                    <button type="button" id="copyEmailBtn" class="btn-copy-email" data-email="jpjaspio.1@gmail.com">
+                        <i data-feather="copy"></i> Copy Email Address
+                    </button>
+                </div>
+
+                <div class="contact-meta">
+                    <span class="meta-item">
+                        <i data-feather="map-pin"></i> Philippines (Remote / On-site)
+                    </span>
+                    <div class="social-links">
+                        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-btn">
+                            <i data-feather="github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/jhomell-jaspio-3a7157330?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-btn">
+                            <i data-feather="linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#" class="footer-logo">
+                    Jhomell<span class="accent-dot">.</span>
+                </a>
+                <p class="footer-copy">&copy; 2026 Jhomell Jaspio. Built with HTML, CSS, Bootstrap &amp; JS.</p>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- bootstrap -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <!-- feather icons (CDN for GitHub Pages) -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        feather.replace();
+    </script>
+    <!-- main js -->
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
